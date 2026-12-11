@@ -31,6 +31,22 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/bx-23-phoenix-wing-9-60gf"
  },
+ "kelabgasing:bx-29-custom-grip-white-ver": {
+  "key": "kelabgasing:bx-29-custom-grip-white-ver",
+  "name": "[ Grip ] BX-29 CUSTOM GRIP WHITE VER.",
+  "price": "MYR 44.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/bx-29-custom-grip-white-ver"
+ },
+ "kelabgasing:bx-30-custom-grip-red-ver": {
+  "key": "kelabgasing:bx-30-custom-grip-red-ver",
+  "name": "[ Grip ] BX-30 CUSTOM GRIP RED VER.",
+  "price": "MYR 44.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/bx-30-custom-grip-red-ver"
+ },
  "kelabgasing:bx-32-wide-xtreme-stadium": {
   "key": "kelabgasing:bx-32-wide-xtreme-stadium",
   "name": "[ Stadium ] BX-32 WIDE XTREME STADIUM",
@@ -95,6 +111,14 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/bx-43-gear-case-white-ver"
  },
+ "kelabgasing:bx-49-dran-strike-4-50ff": {
+  "key": "kelabgasing:bx-49-dran-strike-4-50ff",
+  "name": "[ Starter ] BX-49 DRAN STRIKE 4-50FF",
+  "price": "MYR 79.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/bx-49-dran-strike-4-50ff"
+ },
  "kelabgasing:bx-50-random-booster-vol11": {
   "key": "kelabgasing:bx-50-random-booster-vol11",
   "name": "[ Random Booster ] BX-50 RANDOM BOOSTER VOL.11",
@@ -102,14 +126,6 @@
   "site": "kelabgasing",
   "status": "out_of_stock",
   "url": "https://kelabgasingbeyblade.my/products/bx-50-random-booster-vol11"
- },
- "kelabgasing:bx-51-string-launcher-black-x-green": {
-  "key": "kelabgasing:bx-51-string-launcher-black-x-green",
-  "name": "[ Launcher ] BX-51 STRING LAUNCHER BLACK X GREEN",
-  "price": "MYR 44.90",
-  "site": "kelabgasing",
-  "status": "unknown",
-  "url": "https://kelabgasingbeyblade.my/products/bx-51-string-launcher-black-x-green"
  },
  "kelabgasing:bx-52-lusterdragoon-6-60lc": {
   "key": "kelabgasing:bx-52-lusterdragoon-6-60lc",
@@ -135,14 +151,6 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/bx-57-3on3-deck-case-black-ver"
  },
- "kelabgasing:cx-01-dran-brave-s6-60v": {
-  "key": "kelabgasing:cx-01-dran-brave-s6-60v",
-  "name": "[ Starter ] CX-01 DRAN BRAVE S6-60V",
-  "price": "MYR 85.90",
-  "site": "kelabgasing",
-  "status": "unknown",
-  "url": "https://kelabgasingbeyblade.my/products/cx-01-dran-brave-s6-60v"
- },
  "kelabgasing:cx-02-wizard-arc-r4-55lo": {
   "key": "kelabgasing:cx-02-wizard-arc-r4-55lo",
   "name": "[ Starter ] CX-02 WIZARD ARC R4-55LO",
@@ -150,6 +158,14 @@
   "site": "kelabgasing",
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/cx-02-wizard-arc-r4-55lo"
+ },
+ "kelabgasing:cx-03-perseus-dark-b6-80w": {
+  "key": "kelabgasing:cx-03-perseus-dark-b6-80w",
+  "name": "[ Booster ] CX-03 PERSEUS DARK B6-80W",
+  "price": "MYR 52.90",
+  "site": "kelabgasing",
+  "status": "out_of_stock",
+  "url": "https://kelabgasingbeyblade.my/products/cx-03-perseus-dark-b6-80w"
  },
  "kelabgasing:cx-07-pegasus-blast-atr": {
   "key": "kelabgasing:cx-07-pegasus-blast-atr",
@@ -166,6 +182,14 @@
   "site": "kelabgasing",
   "status": "out_of_stock",
   "url": "https://kelabgasingbeyblade.my/products/cx-08-random-booster-vol7"
+ },
+ "kelabgasing:cx-11-emperor-might-deck-set": {
+  "key": "kelabgasing:cx-11-emperor-might-deck-set",
+  "name": "[ Deck Set ] CX-11 EMPEROR MIGHT DECK SET",
+  "price": "MYR 129.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/cx-11-emperor-might-deck-set"
  },
  "kelabgasing:cx-12-phoenix-flare-z9-80ww": {
   "key": "kelabgasing:cx-12-phoenix-flare-z9-80ww",
@@ -223,6 +247,14 @@
   "status": "out_of_stock",
   "url": "https://kelabgasingbeyblade.my/products/ux-03-wizard-rod-5-70db"
  },
+ "kelabgasing:ux-07-phoenix-rudder-deck-set": {
+  "key": "kelabgasing:ux-07-phoenix-rudder-deck-set",
+  "name": "[ Deck Set ] UX-07 PHOENIX RUDDER DECK SET",
+  "price": "MYR 129.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/ux-07-phoenix-rudder-deck-set"
+ },
  "kelabgasing:ux-10-customize-set-u": {
   "key": "kelabgasing:ux-10-customize-set-u",
   "name": "[ Custom Set ] UX-10 CUSTOMIZE SET U",
@@ -239,6 +271,22 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/ux-11-impact-drake-9-60lr"
  },
+ "kelabgasing:ux-13-golem-rock-1-60un": {
+  "key": "kelabgasing:ux-13-golem-rock-1-60un",
+  "name": "[ Booster ] UX-13 GOLEM ROCK 1-60UN",
+  "price": "MYR 52.90",
+  "site": "kelabgasing",
+  "status": "out_of_stock",
+  "url": "https://kelabgasingbeyblade.my/products/ux-13-golem-rock-1-60un"
+ },
+ "kelabgasing:ux-14-scorpio-spear-0-70z": {
+  "key": "kelabgasing:ux-14-scorpio-spear-0-70z",
+  "name": "[ Starter ] UX-14 SCORPIO SPEAR 0-70Z",
+  "price": "MYR 85.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/ux-14-scorpio-spear-0-70z"
+ },
  "kelabgasing:ux-15-shark-scale-deck-set": {
   "key": "kelabgasing:ux-15-shark-scale-deck-set",
   "name": "[ Deck Set ] UX-15 SHARK SCALE DECK SET",
@@ -254,5 +302,13 @@
   "site": "kelabgasing",
   "status": "out_of_stock",
   "url": "https://kelabgasingbeyblade.my/products/ux-16-clock-mirrage-select"
+ },
+ "kelabgasing:ux-20-glory-valkyrie-lf": {
+  "key": "kelabgasing:ux-20-glory-valkyrie-lf",
+  "name": "[ Starter ] UX-20 GLORY VALKYRIE LF",
+  "price": "MYR 89.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/ux-20-glory-valkyrie-lf"
  }
 }
