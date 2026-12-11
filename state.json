@@ -151,14 +151,6 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/cx-02-wizard-arc-r4-55lo"
  },
- "kelabgasing:cx-05-random-booster-vol6": {
-  "key": "kelabgasing:cx-05-random-booster-vol6",
-  "name": "[ Random Booster ] CX-05 RANDOM BOOSTER VOL.6",
-  "price": "MYR 52.90",
-  "site": "kelabgasing",
-  "status": "out_of_stock",
-  "url": "https://kelabgasingbeyblade.my/products/cx-05-random-booster-vol6"
- },
  "kelabgasing:cx-07-pegasus-blast-atr": {
   "key": "kelabgasing:cx-07-pegasus-blast-atr",
   "name": "[ Starter ] CX-07 PEGASUS BLAST ATR",
@@ -206,14 +198,6 @@
   "site": "kelabgasing",
   "status": "out_of_stock",
   "url": "https://kelabgasingbeyblade.my/products/cx-17-random-booster-vol10"
- },
- "kelabgasing:cx-18-brachio-whip-select": {
-  "key": "kelabgasing:cx-18-brachio-whip-select",
-  "name": "[ Random Booster ] CX-18 BRACHIO WHIP SELECT",
-  "price": "MYR 52.90",
-  "site": "kelabgasing",
-  "status": "out_of_stock",
-  "url": "https://kelabgasingbeyblade.my/products/cx-18-brachio-whip-select"
  },
  "kelabgasing:cx-19-random-booster-croco-tread-select": {
   "key": "kelabgasing:cx-19-random-booster-croco-tread-select",
