@@ -63,6 +63,14 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/bx-34-cobalt-dragoon-2-60c"
  },
+ "kelabgasing:bx-35-random-booster-vol4": {
+  "key": "kelabgasing:bx-35-random-booster-vol4",
+  "name": "[ Random Booster ] BX-35 RANDOM BOOSTER VOL.4",
+  "price": "MYR 54.90",
+  "site": "kelabgasing",
+  "status": "out_of_stock",
+  "url": "https://kelabgasingbeyblade.my/products/bx-35-random-booster-vol4"
+ },
  "kelabgasing:bx-39-shelter-drake-select": {
   "key": "kelabgasing:bx-39-shelter-drake-select",
   "name": "[ Random Booster ] BX-39 SHELTER DRAKE SELECT",
@@ -127,6 +135,14 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/bx-52-lusterdragoon-6-60lc"
  },
+ "kelabgasing:bx-53-all-in-one-set": {
+  "key": "kelabgasing:bx-53-all-in-one-set",
+  "name": "[ All In One Set ] BX-53 ALL IN ONE SET",
+  "price": "MYR 329.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/bx-53-all-in-one-set"
+ },
  "kelabgasing:bx-54-siegsuperion-0-70lp": {
   "key": "kelabgasing:bx-54-siegsuperion-0-70lp",
   "name": "[ Booster ] BX-54 SIEGSUPERION 0-70LP",
@@ -159,6 +175,14 @@
   "status": "out_of_stock",
   "url": "https://kelabgasingbeyblade.my/products/cx-03-perseus-dark-b6-80w"
  },
+ "kelabgasing:cx-05-random-booster-vol6": {
+  "key": "kelabgasing:cx-05-random-booster-vol6",
+  "name": "[ Random Booster ] CX-05 RANDOM BOOSTER VOL.6",
+  "price": "MYR 52.90",
+  "site": "kelabgasing",
+  "status": "out_of_stock",
+  "url": "https://kelabgasingbeyblade.my/products/cx-05-random-booster-vol6"
+ },
  "kelabgasing:cx-07-pegasus-blast-atr": {
   "key": "kelabgasing:cx-07-pegasus-blast-atr",
   "name": "[ Starter ] CX-07 PEGASUS BLAST ATR",
@@ -166,6 +190,14 @@
   "site": "kelabgasing",
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/cx-07-pegasus-blast-atr"
+ },
+ "kelabgasing:cx-08-random-booster-vol7": {
+  "key": "kelabgasing:cx-08-random-booster-vol7",
+  "name": "[ Random Booster ] CX-08 RANDOM BOOSTER VOL.7",
+  "price": "MYR 54.90",
+  "site": "kelabgasing",
+  "status": "out_of_stock",
+  "url": "https://kelabgasingbeyblade.my/products/cx-08-random-booster-vol7"
  },
  "kelabgasing:cx-11-emperor-might-deck-set": {
   "key": "kelabgasing:cx-11-emperor-might-deck-set",
@@ -279,12 +311,12 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/ux-15-shark-scale-deck-set"
  },
- "kelabgasing:ux-16-clock-mirrage-select": {
-  "key": "kelabgasing:ux-16-clock-mirrage-select",
-  "name": "[ Random Booster ] UX-16 CLOCK MIRRAGE SELECT",
+ "kelabgasing:ux-16-clock-mirrage-select-random-booster": {
+  "key": "kelabgasing:ux-16-clock-mirrage-select-random-booster",
+  "name": "[ Random Booster ] UX-16 CLOCK MIRRAGE SELECT RANDOM BOOSTER",
   "price": "MYR 52.90",
   "site": "kelabgasing",
   "status": "out_of_stock",
-  "url": "https://kelabgasingbeyblade.my/products/ux-16-clock-mirrage-select"
+  "url": "https://kelabgasingbeyblade.my/products/ux-16-clock-mirrage-select-random-booster"
  }
 }
