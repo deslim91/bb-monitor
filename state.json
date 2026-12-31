@@ -135,6 +135,14 @@
   "status": "unknown",
   "url": "https://kelabgasingbeyblade.my/products/bx-52-lusterdragoon-6-60lc"
  },
+ "kelabgasing:bx-53-all-in-one-set": {
+  "key": "kelabgasing:bx-53-all-in-one-set",
+  "name": "[ All In One Set ] BX-53 ALL IN ONE SET",
+  "price": "MYR 329.90",
+  "site": "kelabgasing",
+  "status": "unknown",
+  "url": "https://kelabgasingbeyblade.my/products/bx-53-all-in-one-set"
+ },
  "kelabgasing:bx-54-siegsuperion-0-70lp": {
   "key": "kelabgasing:bx-54-siegsuperion-0-70lp",
   "name": "[ Booster ] BX-54 SIEGSUPERION 0-70LP",
@@ -166,6 +174,14 @@
   "site": "kelabgasing",
   "status": "out_of_stock",
   "url": "https://kelabgasingbeyblade.my/products/cx-03-perseus-dark-b6-80w"
+ },
+ "kelabgasing:cx-05-random-booster-vol6": {
+  "key": "kelabgasing:cx-05-random-booster-vol6",
+  "name": "[ Random Booster ] CX-05 RANDOM BOOSTER VOL.6",
+  "price": "MYR 52.90",
+  "site": "kelabgasing",
+  "status": "out_of_stock",
+  "url": "https://kelabgasingbeyblade.my/products/cx-05-random-booster-vol6"
  },
  "kelabgasing:cx-07-pegasus-blast-atr": {
   "key": "kelabgasing:cx-07-pegasus-blast-atr",
